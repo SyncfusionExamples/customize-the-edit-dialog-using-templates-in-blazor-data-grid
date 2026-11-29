@@ -4,7 +4,7 @@
 
 This sample demonstrates how to customize the edit dialog of the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) by using dialog templates and embedding multiple editor components within the editing form. The implementation uses custom editors such as TextBox, NumericTextBox, AutoComplete, DatePicker, and DropDownList inside the dialog template to provide a tailored data-entry experience. The grid displays order data through an `OrderDetails` model and supports dialog-based record editing. An action handler is also used to detect add operations and dynamically adjust dialog behavior when creating new records.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor DataGrid with dialog-based editing.
 - Customizes the edit dialog through a template instead of the default editor layout.
@@ -19,31 +19,34 @@ This sample demonstrates how to customize the edit dialog of the Syncfusion [Bla
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET 10.0 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the project file `CustomizingEditDialog.csproj`.
-3. Restore all NuGet packages.
-4. Build and run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingEditDialog.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
+cd customize-the-edit-dialog-using-templates-in-blazor-data-grid
 dotnet restore
 dotnet run
 ```
 
-3. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Project Structure (.NET 10 standalone Blazor WebAssembly)
+## Project structure
 
 - `CustomizingEditDialog.csproj` — the Blazor WebAssembly app project (`net10.0`).
 - `Program.cs` — app entry point; registers Syncfusion Blazor services.
@@ -52,7 +55,7 @@ dotnet run
 - `Pages/Index.razor` — contains the DataGrid implementation, dialog template configuration, custom editor components, sample order data, `OrderDetails` model, and `OnActionBeginHandler` logic.
 - `wwwroot/index.html` — hosts the app and references the Syncfusion theme and scripts.
 
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
