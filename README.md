@@ -33,14 +33,19 @@ This sample demonstrates how to customize the edit dialog of the Syncfusion [Bla
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomizingEditDialog.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd customize-the-edit-dialog-using-templates-in-blazor-data-grid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
